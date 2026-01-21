@@ -1,16 +1,24 @@
-## Hi there 👋
+## Olá, sou o Davi Laureano 👋
 
-<!--
-**DaviLaureano/DaviLaureano** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/davi-laureano-7b96a02b0/) 
+[![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:davilaureano2007@gmail.com)
 
-Here are some ideas to get you started:
+[![Davi's GitHub stats](https://github-readme-stats.vercel.app/api?username=DaviLaureano&show_icons=true&theme=dark)](https://github.com/DaviLaureano/github-readme-stats)
+<img
+  src="https://github-readme-stats.vercel.app/api/top-langs/?username=DaviLaureano&layout=donut&theme=dark"
+  height="195"
+/>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<div style="display: inline_block">
+  <img align="center" alt="html5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img align="center" alt="css" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img align="center" alt="js" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img align="center" alt="ts" src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img align="center" alt="react" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+</div><br/>
+
+
+
+
+👨‍💻 Cursando Análise e Desenvolvimento de Sistemas
+
